@@ -1,1 +1,0 @@
-print("Diana Humeniuk, SE-2023, 5 group")
